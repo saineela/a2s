@@ -1,0 +1,57 @@
+{
+  "name": "@saineela/a2s",
+  "version": "0.1.0",
+  "description": "Agent to Simulation: a declarative protocol, catalog and dataset for building deterministic simulations from a question.",
+  "type": "module",
+  "license": "MIT",
+  "sideEffects": false,
+  "engines": {
+    "node": ">=20"
+  },
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./v2": {
+      "types": "./dist/v2/index.d.ts",
+      "import": "./dist/v2/index.js"
+    },
+    "./data/a2s-v2-library.json": "./data/a2s-v2-library.json"
+  },
+  "files": [
+    "dist",
+    "data/a2s-v2-library.json",
+    "README.md",
+    "SPEC.md"
+  ],
+  "keywords": [
+    "simulation",
+    "education",
+    "physics",
+    "chemistry",
+    "biology",
+    "deterministic",
+    "agent"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx tests/a2s.test.ts && tsx tests/a2s-v2.test.ts",
+    "test:smoke": "tsx scripts/a2s-v2-smoke.ts",
+    "example": "tsx examples/mix.ts",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.7",
+    "tsup": "^8.3.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}
