@@ -27,6 +27,9 @@
     <img src="https://img.shields.io/badge/version-0.1.0-6366F1?style=for-the-badge" alt="Version">
   </a>
   <img src="https://img.shields.io/badge/TypeScript-Ready-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <a href="https://www.npmjs.com/package/@saineela/a2s">
+    <img src="https://img.shields.io/npm/v/@saineela/a2s?style=for-the-badge&color=CB3837&logo=npm&logoColor=white" alt="npm version">
+  </a>
 </p>
 
 <p align="center">
@@ -183,7 +186,12 @@ The source dataset stores compact simulation descriptions rather than executable
 
 This makes the library extensible without requiring every scenario to carry its own independent implementation.
 
-## Getting started
+## Install
+
+```bash
+npm install @saineela/a2s
+
+## Compile it yourself!
 
 ### Requirements
 
@@ -485,6 +493,10 @@ Copyright © 2026 Sai Neela.
 
 ---
 
-\<p align="center">   \<strong>From questions to models. From models to simulations.\</strong> \</p>
+<p align="center">
+  <strong>From questions to models. From models to simulations.</strong>
+</p>
 
-\<p align="center">   \<a href="[https://github.com/saineela/a2s](https://github.com/saineela/a2s)">Explore A2S on GitHub\</a> \</p>
+<p align="center">
+  <a href="https://github.com/saineela/a2s">Explore A2S on GitHub</a>
+</p>
