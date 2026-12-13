@@ -1,18 +1,42 @@
-<p align="center">   <img src="[https://res.cloudinary.com/dh5uxc6ql/image/upload/v1797173663/logo_unfcl4.png](https://res.cloudinary.com/dh5uxc6ql/image/upload/v1797173663/logo_unfcl4.png)" alt="A2S logo" width="180" /> </p>
+<p align="center">
+  <img src="https://res.cloudinary.com/dh5uxc6ql/image/upload/v1797173663/logo_unfcl4.png" alt="A2S logo" width="750" />
+</p>
 
 <h1 align="center">A2S</h1>
 
-<p align="center">   <strong>Agent-to-Simulation</strong> </p>
+<p align="center">
+  <strong>Agent-to-Simulation</strong>
+</p>
 
-<p align="center">   <em>Give intelligence a way to simulate the world.</em> </p>
+<p align="center">
+  <em>Give intelligence a way to simulate the world.</em>
+</p>
 
-<p align="center">   An open-source framework, declarative protocol, and simulation library that turn questions into structured, deterministic, and visualizable simulations. </p>
+<p align="center">
+  An open-source framework, declarative protocol, and simulation library that turn questions into structured, deterministic, and visualizable simulations.
+</p>
 
-<p align="center">   <a href="[https://github.com/saineela/a2s](https://github.com/saineela/a2s)">     <img src="[https://img.shields.io/github/stars/saineela/a2s?style=for-the-badge&color=8B5CF6&label=stars](https://img.shields.io/github/stars/saineela/a2s?style=for-the-badge&color=8B5CF6&label=stars)" alt="GitHub stars">   </a>   <a href="[https://github.com/saineela/a2s/blob/main/LICENSE](https://github.com/saineela/a2s/blob/main/LICENSE)">     <img src="[https://img.shields.io/badge/license-MIT-22C55E?style=for-the-badge](https://img.shields.io/badge/license-MIT-22C55E?style=for-the-badge)" alt="MIT License">   </a>   <a href="[https://github.com/saineela/a2s/blob/main/package.json](https://github.com/saineela/a2s/blob/main/package.json)">     <img src="[https://img.shields.io/badge/version-0.1.0-6366F1?style=for-the-badge](https://img.shields.io/badge/version-0.1.0-6366F1?style=for-the-badge)" alt="Version">   </a>   <img src="[https://img.shields.io/badge/TypeScript-Ready-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-Ready-3178C6?style=for-the-badge&logo=typescript&logoColor=white)" alt="TypeScript"> </p>
+<p align="center">
+  <a href="https://github.com/saineela/a2s">
+    <img src="https://img.shields.io/github/stars/saineela/a2s?style=for-the-badge&color=8B5CF6&label=stars" alt="GitHub stars">
+  </a>
+  <a href="https://github.com/saineela/a2s/blob/main/LICENSE">
+    <img src="https://img.shields.io/badge/license-MIT-22C55E?style=for-the-badge" alt="MIT License">
+  </a>
+  <a href="https://github.com/saineela/a2s/blob/main/package.json">
+    <img src="https://img.shields.io/badge/version-0.1.0-6366F1?style=for-the-badge" alt="Version">
+  </a>
+  <img src="https://img.shields.io/badge/TypeScript-Ready-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+</p>
 
-<p align="center">   <a href="#introduction">Introduction</a> ·   <a href="#how-it-works">How it works</a> ·   <a href="#features">Features</a> ·   <a href="#getting-started">Getting started</a> ·   <a href="#architecture">Architecture</a> ·   <a href="#roadmap">Roadmap</a> </p>
-
----
+<p align="center">
+  <a href="#introduction">Introduction</a> ·
+  <a href="#how-it-works">How it works</a> ·
+  <a href="#features">Features</a> ·
+  <a href="#getting-started">Getting started</a> ·
+  <a href="#architecture">Architecture</a> ·
+  <a href="#roadmap">Roadmap</a>
+</p>
 
 ## Introduction
 
